@@ -1,0 +1,33 @@
+info:
+  name: Alta Equipo
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/segundapruebajpa/SvEquipoCrear
+  body:
+    type: form-urlencoded
+    data:
+      - name: nombre
+        value: peque2
+      - name: institucion
+        value: nuestraseñoradepeque
+      - name: profesor
+        value: sebas no soy
+      - name: integrantes
+        value: "666"
+      - name: pais
+        value: pequelandia
+      - name: puntaje
+        value: "200"
+      - name: puesto
+        value: "200"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

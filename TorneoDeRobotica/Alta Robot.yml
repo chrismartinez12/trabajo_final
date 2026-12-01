@@ -1,0 +1,38 @@
+info:
+  name: Alta Robot
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/segundapruebajpa/SvRobotCrear?nombre=robot kevin&creador=kevin&funcion=aprender&categoria=ia&puesto=10&puntaje=200&estado=feo
+  params:
+    - name: nombre
+      value: robot kevin
+      type: query
+    - name: creador
+      value: kevin
+      type: query
+    - name: funcion
+      value: aprender
+      type: query
+    - name: categoria
+      value: ia
+      type: query
+    - name: puesto
+      value: "10"
+      type: query
+    - name: puntaje
+      value: "200"
+      type: query
+    - name: estado
+      value: feo
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

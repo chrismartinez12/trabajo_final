@@ -1,0 +1,353 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101114;
+    color: #f1f1f1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: #191a1f;
+    border-bottom: 3px solid #e34b28;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    color: #ff6438;
+    font-size: 27px;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #c9c9c9;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+    padding-bottom: 5px;
+}
+
+nav a:hover {
+    color: #ff6438;
+    border-bottom: 2px solid #ff6438;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 55px 0;
+    flex: 1;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 28px;
+    margin-top: 20px;
+    border-left: 5px solid #ff6438;
+    padding: 5px 0 5px 15px;
+    color: #f5f5f5;
+}
+
+h3 {
+    color: #ff6438;
+    font-size: 19px;
+    margin: 30px 0 18px;
+}
+
+/* MENSAJES DE ERROR */
+
+.error {
+    background: #351d20;
+    border: 1px solid #a83232;
+    color: #ff8585;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* BUSCADOR */
+
+main > form:not(.formulario) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+main > form:not(.formulario) input {
+    flex: 1;
+    padding: 13px 15px;
+    background: #1b1d23;
+    border: 1px solid #383b45;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+main > form:not(.formulario) input:focus {
+    border-color: #ff6438;
+    box-shadow: 0 0 0 3px rgba(255, 100, 56, 0.12);
+}
+
+main > form:not(.formulario) a {
+    color: #ff6438;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+main > form:not(.formulario) a:hover {
+    color: #ff865f;
+}
+
+/* BOTONES */
+
+button,
+.boton {
+    background: #e34b28;
+    color: white;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    transition: 0.3s;
+}
+
+button:hover,
+.boton:hover {
+    background: #ff6438;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(227, 75, 40, 0.2);
+}
+
+/* TABLA DE ROBOTS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1b1d23;
+    border: 1px solid #30333c;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 45px;
+}
+
+th {
+    background: #292c34;
+    color: #ff6438;
+    padding: 16px 13px;
+    text-align: left;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 14px 13px;
+    border-top: 1px solid #30333c;
+    color: #ddd;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background: #252831;
+}
+
+.vacio {
+    text-align: center;
+    color: #aaa;
+    padding: 25px;
+}
+
+/* ACCIONES DE LA TABLA */
+
+.acciones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.acciones a {
+    background: #343741;
+    color: #ddd;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.acciones a:hover {
+    background: #494d59;
+    color: white;
+}
+
+.acciones form {
+    margin: 0;
+}
+
+.peligro {
+    background: #a83232;
+    padding: 10px 16px;
+}
+
+.peligro:hover {
+    background: #d94343;
+    box-shadow: none;
+}
+
+/* FORMULARIO DE REGISTRO */
+
+.formulario {
+    background: #1b1d23;
+    border: 1px solid #30333c;
+    border-radius: 14px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.formulario label {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #e5e5e5;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 14px;
+    background: #111318;
+    border: 1px solid #383b45;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.formulario input:hover,
+.formulario select:hover {
+    border-color: #777;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+    border-color: #ff6438;
+    box-shadow: 0 0 0 3px rgba(255, 100, 56, 0.12);
+}
+
+.formulario select {
+    cursor: pointer;
+}
+
+.formulario button {
+    width: fit-content;
+    align-self: end;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #191a1f;
+    border-top: 1px solid #30323a;
+    text-align: center;
+    padding: 22px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* ADAPTACIÓN A TABLETS Y CELULARES */
+
+@media (max-width: 800px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .formulario {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .formulario button {
+        width: 100%;
+    }
+
+    main {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 1050px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main > form:not(.formulario) {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    main > form:not(.formulario) button {
+        width: 100%;
+    }
+
+    main {
+        width: 94%;
+        padding: 30px 0;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
